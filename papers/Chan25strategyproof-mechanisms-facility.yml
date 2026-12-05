@@ -33,6 +33,8 @@ publications:
   year: 2025
   dblp_key: conf/ecai/Chan0025
   bibtex: "@inproceedings{DBLP:conf/ecai/Chan0025,\n  author    = {Hau Chan and Jianan Lin 0001 and Chenhao Wang 0001},\n  title     = {Strategyproof Mechanisms for Facility Location with Prediction Under the Maximum Cost Objective},\n  booktitle = {ECAI},\n  year      = {2025},\n  url       = {https://doi.org/10.3233/FAIA250948},\n}"
+- name: Auton. Agents Multi Agent Syst.
+  year: 2026
 arxiv: 2509.00439
 s2_id: b3c72058f1e632443fc55e7a02c3a4c75c13ef32
 labels:

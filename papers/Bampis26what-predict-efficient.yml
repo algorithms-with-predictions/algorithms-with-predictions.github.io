@@ -1,0 +1,16 @@
+title: What to Predict for Efficient Scheduling on Parallel Machines
+authors: Evripidis Bampis, Bruno Escoffier, Dimitris Fotakis, Giorgos Mitropoulos, Michalis Xefteris
+labels:
+- scheduling
+- approximation
+publications:
+- name: arXiv
+  url: https://arxiv.org/abs/2611.13980
+  year: 2026
+  month: 11
+  day: 10
+- name: NeurIPS
+  url: https://neurips.cc/virtual/2026/poster/156036
+  year: 2026
+year: 2026
+arxiv: '2611.13980'

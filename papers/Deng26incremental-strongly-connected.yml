@@ -7,6 +7,9 @@ publications:
 - name: arXiv
   url: https://arxiv.org/abs/2604.26062
   year: 2026
+- name: SWAT
+  url: https://doi.org/10.4230/LIPIcs.SWAT.2026.17
+  year: 2026
 year: 2026
 arxiv: 2604.26062
 s2_id: 2774ab592f162622fa9afbd4e07119d1047105ff

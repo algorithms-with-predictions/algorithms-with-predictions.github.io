@@ -1,0 +1,16 @@
+title: Dynamic Optimistic Constrained OCO with Memory via Delay Equivalence
+authors: Mohammed Abdullah, George Iosifidis, Salah Eddine Elayoubi, Tijani Chahed
+labels:
+- online
+- convex optimization
+publications:
+- name: arXiv
+  url: https://arxiv.org/abs/2611.08302
+  year: 2026
+  month: 11
+  day: 5
+- name: NeurIPS
+  url: https://neurips.cc/virtual/2026/poster/154422
+  year: 2026
+year: 2026
+arxiv: '2611.08302'

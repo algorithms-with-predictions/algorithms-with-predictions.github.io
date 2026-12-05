@@ -8,6 +8,9 @@ publications:
   year: 2025
   month: 11
   day: 20
+- name: ICALP
+  url: https://doi.org/10.4230/LIPIcs.ICALP.2026.77
+  year: 2026
 abstract: 'This paper considers using predictions in the context of the online Joint Replenishment Problem with Deadlines
   (JRP-D). Prior work includes asymptotically optimal competitive ratios of $O(1)$ for the clairvoyant setting and $O(\sqrt{n})$
   of the nonclairvoyant setting, where $n$ is the number of items. The goal of this paper is to significantly reduce the competitive

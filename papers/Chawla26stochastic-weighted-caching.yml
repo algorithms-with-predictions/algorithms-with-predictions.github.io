@@ -1,0 +1,13 @@
+title: Stochastic Weighted Caching with Per-Request Predictions
+authors: Shuchi Chawla, Dimitris Christou
+labels:
+- online
+- caching / paging
+publications:
+- name: arXiv
+  url: https://arxiv.org/abs/2610.16045
+  year: 2026
+  month: 10
+  day: 12
+year: 2026
+arxiv: '2610.16045'

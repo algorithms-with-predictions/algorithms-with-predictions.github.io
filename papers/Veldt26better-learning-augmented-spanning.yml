@@ -6,6 +6,9 @@ publications:
 - name: arXiv
   url: https://arxiv.org/abs/2602.24232
   year: 2026
+- name: ICLR
+  url: https://iclr.cc/virtual/2026/poster/10009307
+  year: 2026
 year: 2026
 arxiv: 2602.24232
 s2_id: 42179de7c812617d77097aff4524c7c62e308150

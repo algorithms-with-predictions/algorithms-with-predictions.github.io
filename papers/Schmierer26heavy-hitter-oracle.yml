@@ -1,0 +1,15 @@
+title: "The Heavy Hitter Oracle: Enhancing Frequency Estimation in Skewed Data Streams"
+authors: Lisa Schmierer, Ioana-Oriana Bercea
+labels:
+- streaming
+publications:
+- name: arXiv
+  url: https://arxiv.org/abs/2611.39793
+  year: 2026
+  month: 11
+  day: 29
+- name: NeurIPS
+  url: https://neurips.cc/virtual/2026/poster/154975
+  year: 2026
+year: 2026
+arxiv: '2611.39793'

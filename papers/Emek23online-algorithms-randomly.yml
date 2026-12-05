@@ -21,7 +21,7 @@ publications:
   year: 2023
   month: 2
   day: 10
-- name: Embedded Systems and Applications
+- name: ESA
   url: https://doi.org/10.48550/arXiv.2302.05366
   year: 2023
   dblp_key: conf/esa/EmekGP023

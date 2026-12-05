@@ -6,6 +6,9 @@ publications:
 - name: arXiv
   url: https://arxiv.org/abs/2605.07349
   year: 2026
+- name: NeurIPS
+  url: https://neurips.cc/virtual/2026/poster/150063
+  year: 2026
 year: 2026
 arxiv: 2605.07349
 s2_id: 2ace71bc7c0083414f46976b96dce85e58b9d4fd

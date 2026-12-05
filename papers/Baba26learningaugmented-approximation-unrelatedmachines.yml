@@ -17,5 +17,8 @@ publications:
   year: 2026
   month: 6
   day: 11
+- name: NeurIPS
+  url: https://neurips.cc/virtual/2026/poster/153033
+  year: 2026
 year: 2026
 arxiv: 2606.13133

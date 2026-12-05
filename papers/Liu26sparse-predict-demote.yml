@@ -1,0 +1,14 @@
+title: "Sparse Predict and Demote: Optimal Scheduling with Minimal Size Advice"
+authors: Chengyi Liu, Thodoris Lykouris, Junxuan Shen, Adam Wierman
+labels:
+- scheduling
+- queueing
+- parsimonious / succinct
+publications:
+- name: arXiv
+  url: https://arxiv.org/abs/2611.10293
+  year: 2026
+  month: 11
+  day: 6
+year: 2026
+arxiv: '2611.10293'

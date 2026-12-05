@@ -18,6 +18,9 @@ publications:
     \  eprinttype    = {arXiv},\n  eprint       = {2502.15345},\n  timestamp    = {Thu, 20 Mar 2025 13:28:41 +0100},\n  biburl\
     \       = {https://dblp.org/rec/journals/corr/abs-2502-15345.bib},\n  bibsource    = {dblp computer science bibliography,\
     \ https://dblp.org}\n}\n\n"
+- name: ICML
+  url: https://proceedings.mlr.press/v306/lyu26e.html
+  year: 2026
 year: 2025
 abstract: We study infinite-horizon Discounted Markov Decision Processes (DMDPs) under a generative model. Motivated by the
   Algorithm with Advice framework Mitzenmacher and Vassilvitskii 2022, we propose a novel framework to investigate how a prediction

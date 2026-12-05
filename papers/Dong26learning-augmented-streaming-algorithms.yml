@@ -1,0 +1,16 @@
+title: Learning-Augmented Streaming Algorithms for Approximating Boolean Max-CSPs
+authors: Yinhao Dong, Pan Peng, Ali Vakilian, Santhoshini Velusamy, Xiaoyang Xu
+labels:
+- streaming
+- approximation
+publications:
+- name: arXiv
+  url: https://arxiv.org/abs/2610.19460
+  year: 2026
+  month: 10
+  day: 14
+- name: NeurIPS
+  url: https://neurips.cc/virtual/2026/poster/153162
+  year: 2026
+year: 2026
+arxiv: '2610.19460'

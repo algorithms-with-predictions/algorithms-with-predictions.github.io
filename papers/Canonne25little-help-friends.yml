@@ -25,6 +25,9 @@ publications:
     \        = {10.48550/ARXIV.2505.04949},\n  eprinttype    = {arXiv},\n  eprint       = {2505.04949},\n  timestamp    =\
     \ {Fri, 20 Jun 2025 20:58:56 +0200},\n  biburl       = {https://dblp.org/rec/journals/corr/abs-2505-04949.bib},\n  bibsource\
     \    = {dblp computer science bibliography, https://dblp.org}\n}\n\n"
+- name: ISAAC
+  url: https://doi.org/10.4230/LIPIcs.ISAAC.2026.16
+  year: 2026
 arxiv: 2505.04949
 s2_id: 9330777a7f4505ac672b2b069d371d87cca742e0
 year: 2025

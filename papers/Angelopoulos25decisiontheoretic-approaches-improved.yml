@@ -16,6 +16,9 @@ publications:
   year: 2025
   month: 1
   day: 29
+- name: ICLR
+  url: https://iclr.cc/virtual/2026/poster/10008988
+  year: 2026
 arxiv: 2501.17701
 s2_id: 9c7a68338212e709ab1f8e05d2b986382450309f
 labels:

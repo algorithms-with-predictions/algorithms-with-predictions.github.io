@@ -8,6 +8,9 @@ publications:
 - name: arXiv
   url: https://arxiv.org/abs/2602.12716
   year: 2026
+- name: ESA
+  url: https://doi.org/10.4230/LIPIcs.ESA.2026.128
+  year: 2026
 year: 2026
 arxiv: 2602.12716
 s2_id: 8c13be6898f1f76c77e45f4c8744e158cecb5f95
