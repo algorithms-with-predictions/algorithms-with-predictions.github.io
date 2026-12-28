@@ -1,0 +1,13 @@
+title: Online Allocation with Unknown Shared Supply
+authors: Tzeh Yuan Neoh, Davin Choo, Mengchu Yue, Milind Tambe
+labels:
+- operations research
+- online
+- approximation
+publications:
+- name: NeurIPS
+  url: https://neurips.cc/virtual/2026/loc/sydney/poster/151416
+  year: 2026
+- name: arXiv
+  url: https://arxiv.org/abs/2605.07080
+  year: 2026
